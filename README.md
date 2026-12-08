@@ -1,1 +1,1 @@
-# cesk-unofficial-discord-server
+# cesk-unofficial-discord-server.github.io
